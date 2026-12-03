@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .skip {
+            background-color: #ffa500;
+            padding: 8px;
+            border: 2px solid #000000;
+            position: absolute; /* position relative to top left of viewport */
+            left: -999px; /* pushes item off screeen */
+            top: 10px;
+        }
+        .skip:focus{ /*focus is when its tabbed to */
+            left:10px;
+        }
+
+        h1 {
+        font-family: "Rubik", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: <weight>;
+        font-style: normal;
+        }
+
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <h1>Accessibility</h1>
+    <a href="#skip" class="skip">Skip to Content</a>
+    <nav>
+        <a href="http:www.amazon.com" tabindex="3">Amazon</a><br>
+        <a href="http:www.google.com" tabindex="2">Google</a><br>
+        <a href="http:www.ebay.com" tabindex="1">Ebay</a><br>
+    </nav>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, pariatur temporibus? Quia placeat, accusantium minima, debitis nemo ab aut eum dolor tempore repudiandae corrupti voluptatum, a laborum harum praesentium possimus.</p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, pariatur temporibus? Quia placeat, accusantium minima, debitis nemo ab aut eum dolor tempore repudiandae corrupti voluptatum, a laborum harum praesentium possimus.</p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, pariatur temporibus? Quia placeat, accusantium minima, debitis nemo ab aut eum dolor tempore repudiandae corrupti voluptatum, a laborum harum praesentium possimus.</p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, pariatur temporibus? Quia placeat, accusantium minima, debitis nemo ab aut eum dolor tempore repudiandae corrupti voluptatum, a laborum harum praesentium possimus.</p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, pariatur temporibus? Quia placeat, accusantium minima, debitis nemo ab aut eum dolor tempore repudiandae corrupti voluptatum, a laborum harum praesentium possimus.</p>
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsum, pariatur temporibus? Quia placeat, accusantium minima, debitis nemo ab aut eum dolor tempore repudiandae corrupti voluptatum, a laborum harum praesentium possimus.</p>
+
+    <p id="skip">This is the main content of the site.</p>
+</body>
+</html>

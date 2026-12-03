@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Crispy Chicken Thighs & Mushroom Risotto</title>
+    <link rel="stylesheet" href="style.css">
+
+    
+    <script>
+        function showNav(){
+            document.getElementById("navitems").classList.add("open"); /* Was having trouble getting my nav to show after interacting w hamburger nav, so looked up how to fix on W3 Schools */
+        }
+
+        function hideNav(){
+            document.getElementById("navitems").classList.remove("open");
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body>
+
+<header>
+    <div class="firstrow">
+        <div><i id="hamburger" class="fa fa-bars" onclick="showNav();"></i></div> <!--I got this from W3 schools because I was having a hard time finding icons that looked pleasing on creative commons, to my understanding it is free to use-->
+        <div><i id="close" class="fa fa-times" onclick="hideNav();"></i></div> <!--I got this from W3 schools because I was having a hard time finding icons that looked pleasing on creative commons, to my understanding it is free to use-->
+    </div>
+
+    <nav class="flexspacearound" id="navitems">
+        <a href="https://tibendinn.github.io/ist263/project5/home.html">Home</a>
+        <a href="https://tibendinn.github.io/ist263/project5/chicken.html">Crispy Chicken Thighs & Mushroom Risotto</a>
+        <a href="https://tibendinn.github.io/ist263/project5/steak.html">Steak Frites</a>
+    </nav>
+</header>
+
+<main>
+<section>
+
+<header>
+<h1>Crispy Chicken Thighs & Mushroom Risotto </h1>
+<p class="preptime">Prep time: 15 mins | Cook time: 30 mins</p>
+<p class = "description">Risotto and crispy chicken is one of my favorite simple yet impressive dishes that can be made for any occasion! </p>
+</header>
+
+<div class =ingredients>
+    <article class="img">
+    <img src = "../project7/chicken-sized.png" alt="Chicken">
+    </article>
+
+    <article class="text">
+    <h3>Ingredients:</h3>
+    <ul> 
+        <li>Skin on Bone in Chicken Thighs </li>
+        <li>Rosemary</li>
+        <li>1 cup Arborio Rice </li>
+        <li>4 cups Chicken Broth </li>
+        <li>1 Yellow Onion </li>
+        <li>1 lb Mushrooms </li>
+        <li>3 Garlic Cloves </li>
+        <li>2 TBSP Unsalted Butter </li>
+        <li>½ Cup Dry White Wine </li>
+        <li>1 Cup Shredded Parmesan </li>
+        <li>2 TBSP Chopped Parsley </li>
+        <li>Olive Oil </li>
+        <li>Salt & Pepper</li>
+    </ul>
+    </article>
+</div>
+</section>
+
+<section>
+<h3 class="title">Chicken Thighs</h3>
+
+<div class="chicken">
+    <article class="text">
+    <p>To start, remove the bone from the chicken thigh carefully. Salt your chicken on both sides and pepper only on the side without the skin to avoid burning the pepper. </p>
+
+    <p>Place your chicken skin side down on a lightly oiled stainless-steel pan. Make sure the pan is cold, do not pre-heat! </p>
+
+    <p>Let cook until the skin releases from the pan; the chicken will be seventy-five percent done at this point. Flip and add the spring of rosemary. Cook until the chicken reaches an internal temperature of 165°F . </p>
+  
+    <p>Remove from heat and let rest for 5 minutes before serving. </p>
+
+    <p>NOTE: If you are cooking the chicken and risotto at the same time, I recommend starting the risotto first. The chicken can be cooked in under 15 minutes while the risotto takes 25 minutes. </p>
+    
+    <p> Timing is always the most difficult part of cooking, so be patient with yourself! Chicken thighs are very forgiving and can be kept warm in the oven at 200°F while you finish perfecting the risotto. </p>
+    </article>
+
+    <article class="img">
+    <img src = "../project7/thigh-sized.png" alt="Chicken thigh cooking">
+    </article>
+</div>
+
+</section>
+
+<section>
+<h3 class="title">Risotto</h3>
+<article class="img">
+<img src = "../project7/risotto.png" alt="Risotto in pot">
+</article>
+
+<article>
+<p>Heat a mid-to-large-size pan with a small amount of oil. Add the onions and mushrooms. Sauté until they release some of their liquid. Add the garlic, salt, & pepper and sauté for 1 additional minute. Set this mixture aside. </p>
+
+<p>Melt a TBSP of butter and add risotto – toast lightly. Add the wine and let reduce – 2 minutes.</p> 
+
+<p>NOTE: For adding the broth, you have two options. You can boil the broth in a separate saucepan and add it to the risotto bit by bit. The logic is that this will yield a creamier and more balanced risotto, because the temperatures are all aligned. However, in the interest of saving dishes, I usually add the broth in at room temperature! </p>
+
+<p>Regardless of your choice, add ½ cup of broth at a time. when you have ½ cup left, stir in parmesan & butter with the remaining broth and cook until the risotto reaches al dente. It is best to pull it a minute or two before you think it is ready as it will continue cooking. </p>
+
+<p>Add the mushroom mixture back and combine. Top risotto with fresh parsley and add the chicken thigh – enjoy! </p>
+</article>
+
+</section>
+
+</main>
+
+<footer class="floatnone">
+    <hr>
+    <p>&copy;2026<span class ="quote"> The Greak Red Book</span></p>
+</footer>
+
+</body>
+</html>

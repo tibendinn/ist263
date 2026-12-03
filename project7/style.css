@@ -1,0 +1,152 @@
+        /* General Styles */
+            body{font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: #3E4147;
+                background-color: #F0E5E1;
+            }
+
+            h1, h2 {color:#4E3B3B;}
+            p{color: #4E3B3B; }
+            a {color:#4E3B3B;}        
+
+            h1{font-size: 2em;}
+            h2{font-size: 1.5em;}
+
+
+            h1 {
+                display: flex;
+                justify-content: center;
+            }
+            body {
+                max-width: 1100px;
+                margin: 40px auto;
+                padding: 0 20px;    
+            }
+
+            .preptime, .description, .ingredients {
+                display: flex;
+                justify-content: center;
+          
+        }
+        /*Nav*/
+
+            nav a{color: #F8E2D1;; }
+            nav a:hover{background-color: #6E3329;}
+            
+
+            nav{
+                background-color: #8F4538;
+                padding: 10px;
+                display: flex;
+            }
+            nav div{
+                padding: 5px;
+                display:flex
+            }
+            .flexspacearound{
+                justify-content: space-around;
+            }
+
+            #hamburger {background:none; border: none;}
+            .firstrow {display:flex; justify-content: space-between;}
+
+             @media only screen and (min-width: 900px) {
+            #hamburger, #close {display: none;}
+            }
+            @media only screen and (max-width:899px){
+                a {
+                    display:block;
+                }
+                #navitems{
+                    display:none;
+                }
+                #navitems.open{
+                    display:flex;
+                }
+            }
+
+        /*Home:Flexbox for Content*/
+
+            .about {display: flex;}
+                .about article {flex: 1; padding: 20px;}
+                .article1, .article2 {margin: 10px}
+                .article1 { border-radius: 1em;}
+
+        /*Home: IMG Float*/
+
+            .me{
+                    float: right;
+                    margin: 0px 0px 20px 20px;
+                    padding: 20px
+                }
+            
+        /*Home: Form*/
+        
+        /*Form*/
+
+         .form{
+                clear:both;
+         }
+            
+         .form {display: flex}
+            .form {background-color: #DDAA8D;
+                    padding: 20px;
+                    margin: 10px;
+                    border-radius: 1em;
+                }
+                
+       
+        /* Chicken: Ingredients*/
+        
+                /*Flexbox for Chicken & Ingredients*/
+
+                .ingredients {display: flex;
+                    .text, .img {margin: 10px}
+                    .text { border-radius: 1em;}
+                    }
+
+                /* Mobile Layout for Chicken & Ingredients */
+                @media (max-width: 768px) {
+                .ingredients {
+                    display: flex;
+                    flex-direction: column; 
+                }
+                }   
+
+         /* Chicken: Recipe Content*/
+            .title {justify-content: center;
+                display: flex;
+                margin-top: 20px;
+            }
+                /*Flexbox for Thighs*/
+                .chicken {display: flex;
+                    .text, .img {margin: 10px}
+                    .text { border-radius: 1em;}
+                    }
+                /* Mobile Layout for Thighs */
+                @media (max-width: 768px) {
+                .chicken {
+                    display: flex;
+                    flex-direction: column; 
+                }
+                } 
+
+                /*Float for Risotto*/
+                .img {float: right;
+                    margin: 0px 0px 20px 20px;
+                    padding: 20px
+                }
+
+                .floatnone {float: none;}
+                   
+                /*Flexbox for Risotto ----- commented out but left in case i wanted to use it instead of float
+                .risotto {display: flex;
+                    .text1, .img, .text2{margin: 10px}
+                    .text { border-radius: 1em;}
+                    }
+                /* Mobile Layout for Risotto 
+                @media (max-width: 768px) {
+                .risotto {
+                    display: flex;
+                    flex-direction: column; 
+                }
+                } 
