@@ -52,7 +52,7 @@
              @media only screen and (min-width: 900px) {
             #hamburger, #close {display: none;}
             }
-            @media only screen and (max-width:899px){
+            @media only screen and (max-width:899px){  /*figure out stacking*/
                 a {
                     display:block;
                 }

@@ -1,15 +1,15 @@
 body{font-family: Georgia, 'Times New Roman', Times, serif;
-    color: #3E4147;
+    color: #090e11;
     background-color: #F7F9FE;
 }
 
-h1, h2 {color:#373B44;}
-p{color: #3E4147; }
-a {color:#515151;}
+h1, h2 {color:#243743;}
+p{color: #243743; }
+a {color:#243743;}
 
 nav{background-color:#DCE8EB; }
-nav a{color: #49708A; }
-nav a:hover{background-color: #D0E0EB;}
+nav a{color: #243743; }
+nav a:hover{background-color: #8eacc0;}
 nav{padding:10px;
     margin-botton:30px
 }
@@ -18,7 +18,7 @@ h1{font-size: 2em;}
 h2{font-size: 1.5em;}
 p{font-size: 1em;}
 
-.evenrow {background-color:#748B83;}
+.evenrow {background-color:#90a29c;}
 
 /* Unit 09 */
 @media only screen and (max-width: 800px){
