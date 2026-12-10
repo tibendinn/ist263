@@ -5,36 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Crispy Chicken Thighs &amp; Mushroom Risotto</title>
     <link rel="stylesheet" href="style.css">
-
-    
-    <script>
-        function showNav(){
-            document.getElementById("navitems").classList.add("open"); /* Was having trouble getting my nav to show after interacting w hamburger nav, so looked up how to fix on W3 Schools */
-        }
-
-        function hideNav(){
-            document.getElementById("navitems").classList.remove("open");
-        }
-    </script>
+    <script src="script.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
 </head>
 <body>
+<a href="#skip" class="skip">Skip to Content</a>
 
 <header>
     <div class="firstrow">
-        <div><i id="hamburger" class="fa fa-bars" onclick="showNav();"></i></div> <!--I got this from W3 schools because I was having a hard time finding icons that looked pleasing on creative commons, to my understanding it is free to use-->
-        <div><i id="close" class="fa fa-times" onclick="hideNav();"></i></div> <!--I got this from W3 schools because I was having a hard time finding icons that looked pleasing on creative commons, to my understanding it is free to use-->
+        <i id="hamburger" class="fa fa-bars" onclick="showNav();"></i> <!--I got this from W3 schools-->
+        <i id="close" class="fa fa-times" onclick="hideNav();"></i> <!--I got this from W3 schools-->
     </div>
-
-    <nav class="flexspacearound" id="navitems">
-        <a href="https://tibendinn.github.io/ist263/project7/home.html">Home</a>
-        <a href="https://tibendinn.github.io/ist263/project7/chicken.html">Crispy Chicken Thighs &amp; Mushroom Risotto</a>
-        <a href="https://tibendinn.github.io/ist263/project7/steak.html">Steak Frites</a>
+    
+      <nav class="flexspacearound" id="navitems">
+        <a href="home.html">Home</a>
+        <a href="chicken.html">Crispy Chicken Thighs &amp; Mushroom Risotto</a>
+        <a href="steak.html">Steak Frites</a>
     </nav>
 </header>
 
-<main>
+<main id="skip">
 <section>
 
 <header>
@@ -43,13 +34,13 @@
 <p class = "description">Risotto and crispy chicken is one of my favorite simple yet impressive dishes that can be made for any occasion! </p>
 </header>
 
-<div class =ingredients>
+<div class ="ingredients">
     <article class="img">
-    <img src = "../project7/chicken-sized.png" alt="Chicken">
+    <img src = "chicken-sized.png" alt="Finished Product Chicken alongside Risotto">
     </article>
 
     <article class="text">
-    <h3>Ingredients:</h3>
+    <h2 class = ingredients-title>Ingredients:</h2>
     <ul> 
         <li>Skin on Bone in Chicken Thighs </li>
         <li>Rosemary</li>
@@ -73,13 +64,13 @@
 
 <div class="chicken">
     <article class="text0">
-    <h3 class="heading1">Chicken Thighs</h3>
+    <h2 class="heading1">Chicken Thighs</h2>
 
     <p>To start, remove the bone from the chicken thigh carefully. Salt your chicken on both sides and pepper only on the side without the skin to avoid burning the pepper. </p>
 
     <p>Place your chicken skin side down on a lightly oiled stainless-steel pan. Make sure the pan is cold, do not pre-heat! </p>
 
-    <p>Let cook until the skin releases from the pan; the chicken will be seventy-five percent done at this point. Flip and add the spring of rosemary. Cook until the chicken reaches an internal temperature of 165°F . </p>
+    <p>Let cook until the skin releases from the pan; the chicken will be seventy-five percent done at this point. Flip and add the sprig of rosemary. Cook until the chicken reaches an internal temperature of 165°F. </p>
   
     <p>Remove from heat and let rest for 5 minutes before serving. </p>
 
@@ -89,7 +80,7 @@
     </article>
 
     <article class="img0">
-    <img src = "../project7/thigh-sized.png" alt="Chicken thigh cooking">
+    <img src = "thigh-sized.png" alt="Chicken thigh cooking">
     </article>
 </div>
 
@@ -99,19 +90,19 @@
 
 <div class="risotto">
     <article class="img1">
-    <img src = "../project7/risotto.png" alt="Risotto in pot">
+    <img src = "risotto.png" alt="Risotto in pot">
     </article>
 
     <article class="text1">
-    <h3 class="heading1">Risotto</h3>
+    <h2 class="heading1">Risotto</h2>
 
     <p>Heat a mid-to-large-size pan with a small amount of oil. Add the onions and mushrooms. Sauté for a few minutes. Add the garlic, salt, &amp; pepper and sauté for 1 additional minute. Set this mixture aside. </p>
 
     <p>Melt a TBSP of butter and add risotto – toast lightly. Add the wine and let reduce – 2 minutes.</p> 
 
-    <p> <i>NOTE: You have two options for adding the broth. You can boil the broth in a separate saucepan and add it to the risotto bit by bit. The logic is that this will yield a creamier and more balanced risotto, because the temperatures are  aligned. However, in the interest of saving dishes, I usually add the broth in at room temperature! </i></p>
+    <p> <em>NOTE: You have two options for adding the broth. You can boil the broth in a separate saucepan and add it to the risotto bit by bit. The logic is that this will yield a creamier and more balanced risotto because the temperatures are aligned. However, in the interest of saving dishes, I usually add the broth in at room temperature! </em></p>
 
-    <p>Regardless of your choice, add ½ cup of broth at a time. when you have ½ cup left, stir in parmesan &amp; butter with the remaining broth. It is best to pull it a minute or two before you think it is ready as it will continue cooking. </p>
+    <p>Regardless of your choice, add ½ cup of broth at a time. When you have ½ cup left, stir in parmesan &amp; butter with the remaining broth. It is best to pull the risotto a minute or two before you think it is ready as it will continue cooking. </p>
 
     <p>Add the mushroom mixture back and combine. Top risotto with fresh parsley and add the chicken thigh – enjoy! </p>
     </article>
@@ -120,13 +111,13 @@
 
 
 <article>
-<p class = "callout">Notice the lack of concrete measurements across all recipes - I have complete confidence in your abilities!</p>
+<p class = "callout">Notice the lack of concrete measurements - I have complete confidence in your abilities!</p>
 </article>
 </main>
 
 <footer>
     <hr>
-    <p>&copy;2026<span class ="quote"> The Great Red Book</span></p>
+    <p>&copy;2026<span> Red Book Cooking</span></p>
 </footer>
 
 </body>

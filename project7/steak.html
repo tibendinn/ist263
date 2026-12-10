@@ -5,35 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Steak Frites </title>
     <link rel="stylesheet" href="style.css">
-    
-    <script>
-        function showNav(){
-            document.getElementById("navitems").classList.add("open"); /* Was having trouble getting my nav to show after interacting w hamburger nav, so looked up how to fix on W3 Schools */
-        }
-
-        function hideNav(){
-            document.getElementById("navitems").classList.remove("open");
-        }
-    </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"> 
 
 </head>
 <body>
+<a href="#skip" class="skip">Skip to Content</a>
 
 <header>
     <div class="firstrow">
-        <div><i id="hamburger" class="fa fa-bars" onclick="showNav();"></i></div> <!--I got this from W3 schools because I was having a hard time finding icons that looked pleasing on creative commons, to my understanding it is free to use-->
-        <div><i id="close" class="fa fa-times" onclick="hideNav();"></i></div> <!--I got this from W3 schools because I was having a hard time finding icons that looked pleasing on creative commons, to my understanding it is free to use-->
+        <i id="hamburger" class="fa fa-bars" onclick="showNav();"></i> <!--I got this from W3 schools-->
+        <i id="close" class="fa fa-times" onclick="hideNav();"></i> <!--I got this from W3 schools-->
     </div>
-
-    <nav class="flexspacearound" id="navitems">
-        <a href="https://tibendinn.github.io/ist263/project7/home.html">Home</a>
-        <a href="https://tibendinn.github.io/ist263/project7/chicken.html">Crispy Chicken Thighs &amp; Mushroom Risotto</a>
-        <a href="https://tibendinn.github.io/ist263/project7/steak.html">Steak Frites</a>
+    
+      <nav class="flexspacearound" id="navitems">
+        <a href="home.html">Home</a>
+        <a href="chicken.html">Crispy Chicken Thighs &amp; Mushroom Risotto</a>
+        <a href="steak.html">Steak Frites</a>
     </nav>
 </header>
 
-<main>
+<main id="skip">
 <section>
 
 <header>
@@ -45,13 +37,13 @@
 <div class="ingredients">
 
 <article class="img">
-<img src = "../project7/steak-sized.png" alt="Steak">
+<img src = "steak-sized.png" alt="Finished Product Steak alongside Frites">
 </article>
 
 <article class="text">
-<h3>Ingredients:</h3>
+<h2 class = ingredients-title>Ingredients:</h2>
 <ul>
-    <li>Steak – NY Skirt Steak or Ribeye </li>
+    <li>NY Skirt Steak or Ribeye </li>
     <li>Butter </li>
     <li>Rosemary</li>
     <li>Garlic Clove </li>
@@ -60,7 +52,7 @@
     <li>Salt &amp; Pepper </li>
 </ul>
 
-<a href="#sauce-content" class="heading3"><i> Skip to aditional sauce content &amp; note needed ingredients!</i></a>
+<a href="#sauce-content" class="heading3"><em> Skip to additional sauce content &amp; note needed ingredients!</em></a>
 </article>
 </div>
 
@@ -72,7 +64,7 @@
     <article class = "steak">
     <h3 class ="heading1">Steak </h3>
 
-    <p>Let your steak come to room temperature and pat dry. Season both sides generously with salt and pepper – I love Maldon’s flaky sea salt, but anything will do! Heat your pan until water danced when splashed. Add a neutral oil like avocado oil. Sear the fat caps until some of the fat renders and you get great crust. </p>
+    <p>Let your steak come to room temperature and pat dry. Season both sides generously with salt and pepper – I love Maldon’s flaky sea salt, but anything will do! Heat your pan until water dances when splashed. Add a neutral oil like avocado oil. Sear the fat caps until some of the fat renders and you get great crust. </p>
 
     <p>Place your steak down and press using your hands or with a steak weight. Let them sear for 2 minutes then flip. After 1 minute on the second side, add a tablespoon of butter followed by one clove of peeled garlic and a sprig of rosemary. </p>
 
@@ -107,7 +99,7 @@
     </article>
 
     <article class = "mimg">
-    <img src = "../project7/mushroom-sized.png" alt="Sautéd mushrooms">
+    <img src = "mushroom-sized.png" alt="Sautéd mushrooms in a pan">
     </article>
 
 </div>
@@ -122,7 +114,7 @@
     </article>
 
     <article class="cimg">
-    <img src = "../project7/chimichurri-sized.png" alt="Chimichurri">
+    <img src = "chimichurri-sized.png" alt="Chimichurri in a bowl">
     </article>
 
 </div>
@@ -130,7 +122,7 @@
 <article>
 <p class = "callout">Check out the video below for information on which wine is the best to pair with this meal! </p>
 
-    <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/aNzmyaYz62w?si=TNls0bgWNA0uGHBl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/aNzmyaYz62w?si=TNls0bgWNA0uGHBl" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </article>
 
 </section>
@@ -139,7 +131,7 @@
 
 <footer>
     <hr>
-    <p>&copy;2026<span class ="quote"> The Great Red Book</span></p>
+    <p>&copy;2026<span> Red Book Cooking</span></p>
 </footer>
 
 </body>

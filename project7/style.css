@@ -1,283 +1,313 @@
-        /* General Styles */
-            body{font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-                color: #3E4147;
-                background-color: #F0E5E1;
-            }
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #3E4147;
+    background-color: #F0E5E1;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
 
-            h1, h2 {color:#4E3B3B;}
-            p{color: #4E3B3B; }
-            a {color:#4E3B3B;}        
+h1, h2 { color: #4E3B3B; }
+p { color: #4E3B3B; }
+a { color: #4E3B3B; }
 
-            h1{font-size: 2em;}
-            h2{font-size: 1.5em;}
+h1 {
+    font-size: 2em;
+    display: flex;
+    justify-content: center;
+}
+
+.ingredients-title {
+    font-size: 1.25em;
+}
+.preptime, .description, .ingredients {
+    display: flex;
+    justify-content: center;
+}
+
+/* Skip to Content*/
+.skip {
+    background-color: #c1c4d4;
+    color:#373B44;
+    padding: 8px;
+    border: 2px solid #000000;
+    position: absolute;
+    left: -999px;
+    top: 10px;
+}
+.skip:focus{ 
+    left:10px;
+}
+/* Nav */
+ nav a {
+    color: #F8E2D1;
+    padding: 6px 12px;
+    border-radius: 0.5em;
+    text-decoration: none;
+    transition: background-color 0.2s;  /*  NEW CONTENT Source: https://www.w3schools.com/howto/howto_css_transition_hover.asp*/
+
+}
+
+nav a:hover{background-color: #6E3329;}
 
 
-            h1 {
-                display: flex;
-                justify-content: center;
-            }
-            body {
-                max-width: 1100px;
-                margin: 40px auto;
-                padding: 0 20px;    
-            }
+nav{
+    background-color: #8F4538;
+    padding: 10px;
+    display: flex;
+    border-radius: 1em;
 
-            .preptime, .description, .ingredients {
-                display: flex;
-                justify-content: center;
-          
-        }
-        /*Nav*/
+}
 
-            nav a{color: #F8E2D1;}
-            nav a:hover{background-color: #6E3329;}
-            
-    
-            nav{
-                background-color: #8F4538;
-                padding: 10px;
-                display: flex;
-                border-radius: 1em;
 
-            }
-         
-            .flexspacearound{
-                justify-content: space-around;
-            }
+.flexspacearound{
+    justify-content: space-around;
+}
 
-            #hamburger {background:none; border: none;}
-            .firstrow {display:flex; justify-content: space-between;}
 
-             @media only screen and (min-width: 900px) {
-            #hamburger, #close {display: none;}
-            }
-            @media only screen and (max-width:899px){  
-                nav a {
-                    display:block;
-                }
-                #navitems{
-                    display:none;
-                    
-                }
-                #navitems.open{
-                    display:flex;
-                    flex-direction: column
-                }
-            }
+.firstrow {
+    display: flex;
+    justify-content: space-between;
+}
 
-        /*Home:Flexbox for Content*/
+@media only screen and (min-width: 900px) {
+    #hamburger, #close { display: none; }
+}
 
-            .about {display: flex;}
-                .about article {flex: 1; padding: 20px;}
-                .article1, .article2 {margin: 10px}
-                .article1 { border-radius: 1em;}
+@media only screen and (max-width: 899px) {
+    nav a { display: block; }
 
-        /*Home: IMG Float*/
+    #navitems { display: none; }
+    #navitems.open {
+        display: flex;
+        flex-direction: column;
+    }
 
-            .me{
-                    float: right;
-                    margin: 0px 0px 20px 20px;
-                    padding: 20px
-                }
-            
-        /*Home: Form*/
-        
-        /*Form*/
+#close { display: none; }
+header.menu-open #close { display: block; }
+header.menu-open #hamburger { display: none; }
 
-         .form{
-                clear:both;
-         }
-            
-         .form {display: flex}
-            .form {background-color: #DDAA8D;
-                    padding: 20px;
-                    margin: 10px;
-                    border-radius: 1em;
-                }
-                
-       
-        /* Chicken, Steak: Ingredients*/
-        
-                /*Flexbox for Chicken, Steak & Ingredients*/
+header.menu-open .firstrow { justify-content: flex-end; }
+}
 
-                .ingredients {display: flex;
-                    .text, .img {margin: 10px}
-                    }
+/* Home: Intro */
+.intro {
+    max-width: 768px;
+    margin: 20px auto;
+    padding: 20px;
+    text-align: center;
+    border: 3px double #8F4538; /* NEW CONTENT Source: https://www.w3schools.com/cssref/playdemo.php?filename=playcss_border-style */
+    border-radius: 1em;
+    background-color: #F8E2D1;
+}
 
-                /* Mobile Layout for Chicken, Steak & Ingredients */
-                @media (max-width: 768px) {
-                .ingredients {
-                    display: flex;
-                    flex-direction: column; 
-                }
-                }   
+/* Home: Flexbox for Content */
+.about {
+    display: flex;
+    gap: 20px;
+}
 
-         /* Chicken: Recipe Content*/
-            .title {justify-content: center;
-                display: flex;
-                margin-top: 20px;
-            }
-                /*Flexbox for Thighs*/
-                .chicken {display: flex;
-                    .text0, .img0 {margin: 10px}
-                    }
+.about article {
+    flex: 1;
+    padding: 20px;
+}
 
-                 .chicken {
-                    display: flex;
-                    margin: 20px;
-                    align-items: flex-start;
-                }
+.article1, .article2 {
+    margin: 10px;
+    background-color: #F8E2D1;
+    border-top: 4px solid #8F4538;
+    border-radius: 1em;
+}
 
-                .img0, .text0 {
-                    flex: 1;
-                    margin: 10px;
-                }
+/* Home: IMG Float */
+.me {
+    float: right;
+    width: 200px;
+    height: 200px;
+    object-fit: cover; /* NEW CONTENT Source: https://www.w3schools.com/css/css3_object-fit.asp */
+    border-radius: 50%;
+    border: 4px solid #8F4538;
+    margin: 0 0 20px 20px;
+    padding: 0;
+}
 
-                .img0 img {
-                    width: 70%;
-                    height: auto;
-                }
+/* Home: Form */
+.form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 12px 16px;
+    font-size: 0.85em;
+    background-color: #DDAA8D;
+    border-radius: 1em;
+    clear: both;
+}
 
-                /* Tip Callout */
-                .callout {
-                    text-align: center;
-                    padding: 16px;
-                    border-left: 4px solid #8F4538; /*I looked up how to this on W3 schools source: https://www.w3schools.com/cssref/pr_border-left.php */
-                    background-color: #F8E2D1;
-                    border-radius: 0.5em;
-                }
-                
-                /* Mobile Layout for Thighs */
-                @media (max-width: 768px) {
-                .chicken {
-                    display: flex;
-                    flex-direction: column; 
-                }
-                } 
+.form-title {
+    font-size: 1.1em;
+    margin: 0 0 8px;
+}
 
-        
-                /*Flexbox for Risotto*/
-                .risotto {display: flex;
-                    .text1, .img1 {margin: 10px}
-                    }
+.form-field {
+    width: 100%;
+    max-width: 260px;
+    padding: 4px 6px;
+    margin: 2px 0 8px;
+    border: 2px solid #8F4538;
+    border-radius: 0.5em;
+}
 
-                .risotto {
-                    display: flex;
-                    margin: 20px;
-                    align-items: flex-start;
-                }
+.form-textarea {
+    height: 60px;
+    resize: vertical;
+}
 
-                .img1, .text1 {
-                    flex: 1;
-                    margin: 10px;
-                }
+.form-text { margin: 6px 0; }
 
-                .img1 img {
-                    width: 90%;
-                    height: auto;
-                }
+.form-button { /* Source: https://www.w3schools.com/css/css3_buttons.asp */
+    padding: 6px 16px;
+    font-size: 0.9em;
+    background-color: #8F4538;
+    color: #F8E2D1;
+    border: none;
+    border-radius: 0.5em;
+    cursor: pointer;
+}
 
-                /* Mobile Layout for Risotto */
-                @media (max-width: 768px) {
-                .risotto {
-                    flex-direction: column; 
-                }
-                } 
+.form-button:hover { background-color: #6E3329; }
 
-        /*Steak Recipe Content*/
+/* Chicken, Steak: Ingredients */
+.ingredients .text,
+.ingredients .img { margin: 20px; }
 
-                /*Steak: Steak & Frites Content*/
-                    .sfcontent {display: flex; 
-                        gap: 20px;
-                        align-items:flex-start;}
+/* Chicken: Thighs */
+.chicken {
+    display: flex;
+    margin: 20px;
+    align-items: center;
+}
 
-                    .sfcontent .steak, .sfcontent .frites {
-                            flex: 1 1 0;              
-                            min-width: 0;             
-                            margin: 0;
-                        }
+.img0, .text0 {
+    flex: 1;
+    margin: 10px;
+}
 
-                    @media (max-width: 768px) {
-                        .sfcontent {
-                            display: flex;
-                            flex-direction: column; 
-                        }
-                        } 
+.img0 img {
+    width: 70%;
+    height: auto;
+}
 
-            
-                /* Steak: Sauce Options*/
-                .heading3 {justify-content: center;
-                    display: flex;
-                    margin-top: 20px;
-                }
-                /*Flexbox for Mushroom Content*/
-                .mushroom {display: flex;
-                    .mtext, .mimg {margin: 10px}
-                    .mtext { border-radius: 1em;}
-                    }
-                /* Mobile Layout for Mushroom Content */
-                @media (max-width: 768px) {
-                .mushroom {
-                    display: flex;
-                    flex-direction: column; 
-                }
-                } 
+/* Tip Callout */
+.callout {
+    text-align: center;
+    font-weight: bold;
+    padding: 16px;
+    border-left: 4px solid #8F4538; /* NEW CONTENT Source: https://www.w3schools.com/cssref/pr_border-left.php */
+    background-color: #F8E2D1;
+    border-radius: 0.5em;
+}
 
-                /*Flexbox for Chimichurri Content*/
-                .chimichurri {display: flex;
-                    .ctext, .cimg {margin: 10px}
-                    .ctext { border-radius: 1em;}
-                    }
-                /* Mobile Layout for Thighs */
-                @media (max-width: 768px) {
-                .chimichurri {
-                    display: flex;
-                    flex-direction: column; 
-                }
-                } 
+/* Chicken: Risotto */
+.risotto {
+    display: flex;
+    margin: 20px;
+    align-items: center;
+}
 
-                /*Image Box Shadow Styling - NEW CONCEPT from https://www.w3schools.com/howto/howto_css_image_responsive.asp and https://stackoverflow.com/questions/29966499/border-radius-in-percentage-and-pixels-px-or-em */
-                .mimg img, .cimg img, .ingredients img, .img0 img, .img1 img{
-                    border-radius: 1em;
-                    box-shadow: 0 4px 10px rgba(78, 59, 59, 0.2);
-                }
+.img1, .text1 {
+    flex: 1;
+    margin: 10px;
+}
 
-                /* Chicken & Steak: Recipe Card Styling */
-               
-                .heading1 {
-                    justify-content: center;
-                    display: flex;
-                    font-size: 1.6em;
-                    padding-bottom: 8px;
-                    margin-bottom: 16px;
-                    border-bottom: 3px solid #8F4538; 
-                }
-                 /* Sauce Section Styling */
-                
-                .mushroom, .chimichurri {
-                    background-color: #DDAA8D;        
-                    border-radius: 1em;
-                    padding: 20px;
-                    margin: 20px 0;
-                    align-items: center;               
-                    gap: 20px;
-                }
-                .mtext, .ctext { flex: 1; }
+.img1 img {
+    width: 90%;
+    height: auto;
+}
 
-                .mtext h4, .ctext h4 {
-                color: #6E3329;
-                font-size: 1.25em;
-                margin-top: 0;
-            }
+/* Steak: Steak and Frites */
+.sfcontent {
+    display: flex;
+    gap: 40px;
+    margin: 20px;
+    align-items: flex-start;
+}
 
-            /*Fix for Overflowing Video*/
-            img, iframe { max-width: 100%; }
-            img { height: auto; }
+.sfcontent .steak, .sfcontent .frites {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+    padding: 10px;
+}
 
-            /* Nav Styling NEW CONTENT from https://www.w3schools.com/howto/howto_css_transition_hover.asp*/
-            nav a {
-                padding: 6px 12px;
-                border-radius: 0.5em;
-                text-decoration: none;
-                transition: background-color 0.2s;
-            }
+/* Steak: Sauce Options */
+.heading3 {
+    justify-content: center;
+    display: flex;
+    margin-top: 20px;
+}
+
+.mushroom, .chimichurri {
+    display: flex;
+    background-color: #DDAA8D;
+    border-radius: 1em;
+    border: 3px double #4E3B3B;
+    padding: 20px;
+    margin: 20px 0;
+    align-items: center;
+}
+
+.mtext, .mimg, .ctext, .cimg { margin: 10px; }
+
+.mtext, .ctext { flex: 1; }
+
+.mtext h4, .ctext h4 {
+    color: #4E3B3B;
+    font-size: 1.25em;
+    margin-top: 0;
+}
+
+/* Image Box Shadow Styling - NEW CONCEPT Source: https://www.w3schools.com/howto/howto_css_image_responsive.asp and https://stackoverflow.com/questions/29966499/border-radius-in-percentage-and-pixels-px-or-em */
+.mimg img, .cimg img, .ingredients img, .img0 img, .img1 img {
+    border-radius: 1em;
+    box-shadow: 0 4px 10px rgba(78, 59, 59, 0.2);
+}
+
+/* Chicken and Steak: Recipe Card Styling */
+.heading1 {
+    justify-content: center;
+    display: flex;
+    font-size: 1.6em;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    border-bottom: 3px solid #8F4538;
+}
+
+/* Fix for Overflowing Video and Video Styling */
+img, iframe { max-width: 100%; }
+
+iframe {
+    display: block;
+    margin: 20px auto;
+    border: 0;
+    border-radius: 1em;
+    box-shadow: 0 4px 10px rgba(78, 59, 59, 0.2);
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+    .ingredients,
+    .chicken,
+    .risotto,
+    .sfcontent,
+    .mushroom,
+    .chimichurri,
+    .about {
+        flex-direction: column;
+    }
+
+    .chicken,
+    .risotto { align-items: stretch; }
+}
